@@ -1,0 +1,30 @@
+<!-- coingecko-styled.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" aria-labelledby="geckoTitle" role="img">
+  <title id="geckoTitle">Coin with gecko emblem</title>
+  <!-- Coin base -->
+  <defs>
+    <radialGradient id="g1" cx="35%" cy="25%">
+      <stop offset="0%" stop-color="#fff7cc" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.98"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="url(#g1)" stroke="#b45309" stroke-width="4"/>
+  <!-- Outer ring decoration -->
+  <circle cx="64" cy="64" r="48" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6 6" opacity="0.9"/>
+  <!-- Stylized gecko (simple shape) -->
+  <path d="M40 60
+           C40 52, 52 44, 66 50
+           C78 55, 82 66, 74 74
+           C84 70, 92 62, 96 54
+           C94 72, 78 86, 58 88
+           C48 90, 42 82, 46 74
+           C42 70, 40 66, 40 60 Z"
+        fill="#065f46" stroke="#064e3b" stroke-width="1.5" transform="translate(0,0)"/>
+  <!-- Eye -->
+  <circle cx="68" cy="52" r="2" fill="#fff"/>
+  <!-- Tail swirl -->
+  <path d="M52 84 C56 92, 70 96, 78 88" fill="none" stroke="#064e3b" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Tiny coins accent -->
+  <circle cx="22" cy="24" r="3" fill="#fff3cd" opacity="0.9"/>
+  <circle cx="106" cy="26" r="2" fill="#fff3cd" opacity="0.85"/>
+</svg>

@@ -1,0 +1,15 @@
+<!-- chart.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" aria-labelledby="chartTitle" role="img">
+  <title id="chartTitle">Chart icon</title>
+  <rect width="64" height="64" rx="8" fill="#0f172a"/>
+  <!-- Bars -->
+  <rect x="10" y="34" width="8" height="18" rx="1" fill="#60a5fa"/>
+  <rect x="26" y="24" width="8" height="28" rx="1" fill="#3b82f6"/>
+  <rect x="42" y="16" width="8" height="36" rx="1" fill="#2563eb"/>
+  <!-- Line (path) -->
+  <path d="M6 46 C18 38, 30 30, 38 34 C46 38, 58 28, 58 20" fill="none" stroke="#facc15" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+  <!-- Points -->
+  <circle cx="12" cy="40" r="2.5" fill="#f59e0b"/>
+  <circle cx="28" cy="32" r="2.5" fill="#f59e0b"/>
+  <circle cx="44" cy="24" r="2.5" fill="#f59e0b"/>
+</svg>
